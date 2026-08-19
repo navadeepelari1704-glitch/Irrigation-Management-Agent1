@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+models/*.pkl
+data/water_usage.csv
+data/user_profile.json
